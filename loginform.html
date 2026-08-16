@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form id="loginForm">
+        <div class="form-group">
+            <label for="userName">Name :</label>
+            <input id="userName" type="text" name="userName">
+        </div>
+
+        <div class="form-group">
+            <label for="password">Password :</label>
+            <input id="password" type="password" name="password">
+        </div>
+
+        <div class="form-group">
+            <button type="submit">Login</button>
+        </div>
+
+    </form>
+
+    <script>
+        let loginForm = document.getElementById("loginForm")
+        console.log(loginForm)
+        loginForm.addEventListener("submit", async (e) => {
+            e.preventDefault()
+            // console.log("form submited")
+            console.log(e.target)
+            const formData = new FormData(e.target)
+            // console.log(formData)
+            // comsole.log(formData.entries())
+            const data = Object.fromEntries(formData.entries())
+            console.log(data)
+            console.log(JSON.stringify(data))
+            try {
+                let res = await fetch("http://dummyjson.com/auth/login",{
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify(data)
+                })
+                result = await res.json
+                console.log(res.json())
+            }
+            catch (err) {
+                console.log(arr.message)
+            }
+        })
+
+    </script>
+
+</body>
+
+</html>

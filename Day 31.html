@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <!-- event -->
+    <!-- onclick, onchange -->
+
+    <button onclick="alertA()">click</button>
+    <p id="alert"></p>
+
+    <!-- even lisener -->
+    <button id="btn">image change</button>
+    <img id="img" src="../../files/images (3).jpg" alt="this this image" width="100">
+
+    <script>
+        function alertA() {
+            // alert("haii")
+            document.getElementById("alert").innerHTML = "hii everyone i am santhosh"
+        }
+
+        // <!-- eventlisener -->
+        let btn = document.getElementById("btn")
+        btn.addEventListener("click", function () {
+            document.getElementById("img").src = "https://www.bing.com/th/id/OIP.ayACpdslq2Oq9hSUQnfMWQHaF1?w=193&h=152&c=8&rs=1&qlt=90&o=6&dpr=1.3&pid=ImgAns&rm=2"
+        })
+
+    </script>
+</body>
+
+</html>

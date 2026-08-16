@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <form id="loginform">
+        <label for="username">name :</label>
+        <input type="text" id="username">
+        <label for="email">email :</label>
+        <input type="email" id="mail">
+        <button type="submit">submit</button>
+
+    </form>
+
+    <script>
+        // let form = document.getElementById("loginform")
+        // form.addEventListener("submit", (e) => {
+        //     e.preventDefault() //prevent refresh
+        //     console.log(e.target.value)
+        //     alert("submited")
+        // })
+
+        let form = document.getElementById("loginform")
+        form.addEventListener("submit", (e) => {
+            e.preventDefault() //prevent refresh
+            console.log(e.target.elements[0].value)
+            alert(`${e.target.elements[0].value}, you submited the form`)
+            let username = document.getElementById("username").value
+            let email = document.getElementById("mail").value
+            console.log(username)
+            alert(username + email)
+        })
+
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <h1 id="title" class="intro">Introduction</h1>
+    <!-- <p id="msg">hi,</p> -->
+    <p id="msg">hi, how are you ?</p>
+    <h2 class="intro">second heading</h2>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit.
+        Nemo accusantium praesentium voluptas enim consequatur
+        unde, dolorem a eligendi dolore voluptatem. Ducimus,
+        beatae? Dignissimos tempora accusantium voluptatem in
+        voluptates, dolore illum.</p>
+    <!-- nested -->
+    <div class="container">
+        <h1>title</h1>
+        <div class="card">
+            <p>para</p>
+            <button>click</button>
+        </div>
+    </div>
+
+    <script>
+        //  id
+        let msg = document.getElementById("msg")
+        console.log(msg)
+        // class
+        console.log(document.getElementsByClassName("intro"))
+        // tag
+        console.log(document.getElementsByTagName("p"))
+        // queryselector
+        console.log(document.getElementsByTagName("msg"))
+        console.log(document.getElementsByTagName("intro"))
+
+        let btn = document.querySelector(".container .card button")
+        console.log(btn)
+
+        // textcontent and inner.html
+        let fruit = "apple"
+        document.getElementById("para").innerHTML = fruit
+        document.getElementById("title").textContent = "let as start"
+
+        document.querySelector(".card").innerhtml = "<button>join</button>"
+        console.log(document.querySelectorAll(".intro"))
+        // style
+        msg.style.color = "red"
+        msg.style.background = "yellow"
+
+        // change attributes
+        // document.getElementById("img").src = "images(3).jpg"
+
+    </script>
+</body>
+
+</html>
